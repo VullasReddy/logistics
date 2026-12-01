@@ -1,0 +1,13 @@
+package com.fleet360.model;
+
+public enum Role {
+    ROLE_FLEET_MANAGER,
+    ROLE_ADMIN,
+    ROLE_DISPATCHER,
+    ROLE_DRIVER,
+    ROLE_WAREHOUSE_MANAGER,
+    ROLE_LOGISTICS_MANAGER,
+    ROLE_CUSTOMER,
+    ROLE_FINANCE_MANAGER
+}
+
